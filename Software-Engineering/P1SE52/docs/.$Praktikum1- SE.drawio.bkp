@@ -1,0 +1,141 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="Página-1" id="rx9whF9I_7048rXf6kUX">
+    <mxGraphModel dx="543" dy="805" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vuohfL27BZQfy6aNZTxe-1" value=": Kunde" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-2" value=": Berechnung&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="220" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-3" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="vuohfL27BZQfy6aNZTxe-12" target="vuohfL27BZQfy6aNZTxe-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="740" as="sourcePoint" />
+            <mxPoint x="170" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-4" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="vuohfL27BZQfy6aNZTxe-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="279.29" y="740" as="sourcePoint" />
+            <mxPoint x="279.28999999999996" y="130.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-5" value="buchung : Buchungen" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="390" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-6" value="zimmer : Zimmer" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-8" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="vuohfL27BZQfy6aNZTxe-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="279.29" y="740" as="sourcePoint" />
+            <mxPoint x="279.28999999999996" y="130.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-9" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="275" y="190" width="10" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-11" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="vuohfL27BZQfy6aNZTxe-12" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="740" as="sourcePoint" />
+            <mxPoint x="120" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="115" y="190" width="10" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-13" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="vuohfL27BZQfy6aNZTxe-20" target="vuohfL27BZQfy6aNZTxe-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="464.29" y="740" as="sourcePoint" />
+            <mxPoint x="464.28999999999996" y="130.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="vuohfL27BZQfy6aNZTxe-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="464.29" y="243" as="sourcePoint" />
+            <mxPoint x="465" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-16" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="vuohfL27BZQfy6aNZTxe-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="464.29" y="293" as="sourcePoint" />
+            <mxPoint x="465" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-14" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="460" y="230" width="10" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-18" value="Buchungen ( Zimmer, Tage)" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry y="20" width="160" relative="1" as="geometry">
+            <mxPoint x="125" y="200" as="sourcePoint" />
+            <mxPoint x="280" y="200" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-21" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="vuohfL27BZQfy6aNZTxe-20" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="464.29" y="740" as="sourcePoint" />
+            <mxPoint x="465" y="231" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-20" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="460" y="370" width="10" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-22" value="getAnzahlTage ()" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry y="20" width="160" relative="1" as="geometry">
+            <mxPoint x="290" y="250" as="sourcePoint" />
+            <mxPoint x="460" y="250" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-23" value="sum" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" target="vuohfL27BZQfy6aNZTxe-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="275" y="690" as="sourcePoint" />
+            <mxPoint x="195" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-24" value="tage" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="280" as="sourcePoint" />
+            <mxPoint x="285" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-25" value="getZimmer" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry y="20" width="160" relative="1" as="geometry">
+            <mxPoint x="285" y="430" as="sourcePoint" />
+            <mxPoint x="460" y="430" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-26" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="585" y="370" width="10" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-27" value="getTagesPreis ()" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry y="10" width="160" relative="1" as="geometry">
+            <mxPoint x="475" y="390" as="sourcePoint" />
+            <mxPoint x="585" y="390" as="targetPoint" />
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-28" value="loop (1,*)" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="1" vertex="1">
+          <mxGeometry x="180" y="220" width="450" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-29" value="Tagespreis" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;" parent="1" source="vuohfL27BZQfy6aNZTxe-26" target="vuohfL27BZQfy6aNZTxe-9" edge="1">
+          <mxGeometry y="10" width="160" relative="1" as="geometry">
+            <mxPoint x="475" y="490" as="sourcePoint" />
+            <mxPoint x="585" y="490" as="targetPoint" />
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vuohfL27BZQfy6aNZTxe-30" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.532;entryY=0.857;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="589" y="740" as="sourcePoint" />
+            <mxPoint x="589.29" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
